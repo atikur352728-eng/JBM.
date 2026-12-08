@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Java Typing Speed Trainer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>বাংলা ও ইংরেজি টাইপিং প্র্যাকটিস</h2>
+
+    <form action="/practice" method="get">
+
+        <label>মোড সিলেক্ট করুন:</label>
+
+        <select name="mode" id="mode">
+            <option value="bangla_serial">
+                বাংলা ৫০ বর্ণ (সিরিয়াল)
+            </option>
+
+            <option value="bangla_random">
+                বাংলা ৫০ বর্ণ (এলোমেলো)
+            </option>
+
+            <option value="eng_serial">
+                English A-Z (Serial)
+            </option>
+
+            <option value="eng_random">
+                English A-Z (Random)
+            </option>
+        </select>
+
+        <button type="submit">নতুন টেক্সট আনুন</button>
+
+    </form>
+
+    <div class="target" id="targetText">
+        অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ
+    </div>
+
+    <textarea
+        id="typedBox"
+        placeholder="এখানে টাইপ করুন..."
+        oninput="checkTyping()">
+    </textarea>
+
+    <div class="info">
+
+        <div>সময়: <span id="sec">0</span>s</div>
+
+        <div>WPM: <span id="wpm">0</span></div>
+
+        <div>Accuracy: <span id="acc">100</span>%%</div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
